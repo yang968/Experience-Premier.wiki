@@ -46,28 +46,14 @@
 
 ### `tasks`
 
-| Name       | Type    | Property              |
-| :--------- | :------ | :-------------------- |
-| `id`       | Integer | Primary Key           |
-| `user`     | Integer | Foreign Key, Required |
-| `date`     | Date    | Required              |
+| Name        | Type    | Property              |
+| :---------- | :------ | :-------------------- |
+| `id`        | Integer | Primary Key           |
+| `user`      | Integer | Foreign Key, Required |
+| `transcript`| String  | Required              |
+| `date`      | Date    | Required              |
 
 - Dependent destroy Data and transcript
-
-### `transcripts`
-
-| Name        | Type    | Property              |
-| :---------- | :------ | :-------------------- |
-| `id`        | Integer | Primary Key           |
-| `transcript`| Text    | Required, Default: "" |
-
-### `taskTranscripts`
-
-| Name        | Type    | Property              |
-| :---------- | :------ | :-------------------- |
-| `id`        | Integer | Primary Key           |
-| `task`      | Integer | Foreign Key, Required |
-| `transcript`| Integer | Foreign Key, Required |
 
 ### `data` (Individual Data)
 
