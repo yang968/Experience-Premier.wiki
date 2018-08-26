@@ -52,15 +52,6 @@
 | `user`      | Integer | Foreign Key, Required |
 | `transcript`| String  | Required              |
 | `date`      | Date    | Required              |
+| `results`   | String  | Required              |
 
-- Dependent destroy Data and transcript
 
-### `data` (Individual Data)
-
-| Name       | Type    | Property              |
-| :--------- | :------ | :-------------------- |
-| `id`       | Integer | Primary Key           |
-| `task`     | Integer | Foreign Key, Required |
-| `results`  | Text    | Required              |
-
-- Find a way to store results
