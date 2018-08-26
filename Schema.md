@@ -1,6 +1,6 @@
 # Schema
 
-### User
+### `users`
 
 | Name         | Type    | Property                  |
 | :----------- | :------ | :--------------------     |
@@ -15,7 +15,7 @@
 
 - Dependent destroy Employees, Team table
 
-### Employee
+### `employees`
 
 | Name       | Type    | Property              |
 | :--------- | :------ | :-------------------- |
@@ -24,7 +24,7 @@
 | `employee` | Integer | Foreign Key, Required |
 | `date`     | Date    | Required              |
 
-### Company
+### `companies`
 
 | Name       | Type    | Property                     |
 | :--------- | :------ | :--------------------------- |
@@ -34,14 +34,14 @@
 | `ceo`      | Integer | Foreign Key, Required, Bonus |
 | `date`     | Date    | Required                     |
 
-### Industry (Bonus)
+### `industries` (Bonus)
 
 | Name       | Type    | Property              |
 | :--------- | :------ | :-------------------- |
 | `id`       | Integer | Primary Key           |
 | `name`     | String  | Required              |
 
-### Team
+### `teams`
 
 | Name       | Type    | Property              |
 | :--------- | :------ | :-------------------- |
@@ -52,7 +52,7 @@
 
 - [company, name] unique
 
-### Task
+### `tasks`
 
 | Name       | Type    | Property              |
 | :--------- | :------ | :-------------------- |
@@ -62,14 +62,14 @@
 
 - Dependent destroy Data and transcript
 
-### Transcript
+### `transcripts`
 
 | Name        | Type    | Property              |
 | :---------- | :------ | :-------------------- |
 | `id`        | Integer | Primary Key           |
 | `transcript`| Text    | Required, Default: "" |
 
-### Task Transcript
+### `taskTranscripts`
 
 | Name        | Type    | Property              |
 | :---------- | :------ | :-------------------- |
@@ -77,7 +77,7 @@
 | `task`      | Integer | Foreign Key, Required |
 | `transcript`| Integer | Foreign Key, Required |
 
-### Data (Individual Data)
+### `data` (Individual Data)
 
 | Name       | Type    | Property              |
 | :--------- | :------ | :-------------------- |
