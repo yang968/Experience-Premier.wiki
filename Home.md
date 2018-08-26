@@ -2,5 +2,5 @@
 
 Welcome to the ExP wiki!
 
-Pages: 
+## Wiki Contents: 
 - [Schema](https://github.com/yang968/ExP/wiki/Schema)
