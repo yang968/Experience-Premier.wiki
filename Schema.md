@@ -10,7 +10,7 @@
 | `firstName`  | String  | Required                  |
 | `lastName`   | String  | Required                  |
 | `company`    | Integer | Foreign Key, Required     |
-| `manager`    | Integer | Foreign Key, Required     |
+| `manager`    | Integer | Foreign Key, Optional     |
 | `team`       | Integer | Foreign Key, Required     |
 | `date`       | Date    | Required                  | 
 
