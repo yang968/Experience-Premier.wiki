@@ -10,19 +10,11 @@
 | `firstName`  | String  | Required                  |
 | `lastName`   | String  | Required                  |
 | `company`    | Integer | Foreign Key, Required     |
+| `manager`    | Integer | Foreign Key, Required     |
 | `team`       | Integer | Foreign Key, Required     |
 | `date`       | Date    | Required                  | 
 
 - Dependent destroy Employees, Team table
-
-### `employees`
-
-| Name       | Type    | Property              |
-| :--------- | :------ | :-------------------- |
-| `id`       | Integer | Primary Key           |
-| `manager`  | Integer | Foreign Key, Required |
-| `employee` | Integer | Foreign Key, Required |
-| `date`     | Date    | Required              |
 
 ### `companies`
 
