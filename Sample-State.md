@@ -13,7 +13,7 @@
       speechToken: '...',
       languageToken: '...'
     },
-    employees: {  (Send/Receive when /register, /login, /overview, Add/Edit/Delete a subordinate)
+    employees: {  (Send/Receive when /register, /login, /overview, Edit/Delete a subordinate)
       'id of subordinate': {
         email: '...',
         firstName: '...',
@@ -36,8 +36,8 @@
       email: '...',
       firstName: '...',
       lastName: '...',
-      subordinates: ['...', '...', ...] (Array of IDs),
-      tasks: ['...', '...', ...] (Array of IDs)
+      subordinates: ['...', '...', ...] (Array of IDs, Update when a subordinate is edited/deleted),
+      tasks: ['...', '...', ...] (Array of IDs, Update when a task is added/deleted)
     }
   },
   errors: ['...', '...', ...] (Array of Errors. Updated anytime)
