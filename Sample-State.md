@@ -21,7 +21,7 @@
       }
     },
     tasks: {  (Send/Receive when /register, /login, /overview, Add/Delete a task)
-      'id of task': {
+      'id of user': {
         user: '...', (id of user)
         transcript: '...',
         date: '...',
@@ -36,8 +36,7 @@
       email: '...',
       firstName: '...',
       lastName: '...',
-      subordinates: ['...', '...', ...] (Array of IDs, Update when a subordinate is edited/deleted),
-      tasks: ['...', '...', ...] (Array of IDs, Update when a task is added/deleted)
+      subordinates: ['...', '...', ...] (Array of IDs, Update when a subordinate is edited/deleted)
     }
   },
   errors: ['...', '...', ...] (Array of Errors. Updated anytime)
