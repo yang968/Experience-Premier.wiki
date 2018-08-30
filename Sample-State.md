@@ -13,20 +13,21 @@
       speechToken: '...',
       languageToken: '...'
     },
-    employees: {  (Send/Receive when /register, /login, /overview, Edit/Delete a subordinate)
-      'id of subordinate': {
-        email: '...',
-        firstName: '...',
-        lastName: '...'
-      }
-    },
     tasks: {  (Send/Receive when /register, /login, /overview, Add/Delete a task)
-      'id of user': {
+      'id of user': [{
         user: '...', (id of user)
         transcript: '...',
         date: '...',
         results: '...'
-      }
+      }]
+    },
+    subordinatePerformances: {
+      'id of user': [{
+        user: '...', (id of user)
+        transcript: '...',
+        date: '...',
+        results: '...'
+      }]
     }
   },
   session: {
@@ -36,7 +37,7 @@
       email: '...',
       firstName: '...',
       lastName: '...',
-      subordinates: ['...', '...', ...] (Array of IDs, Update when a subordinate is edited/deleted)
+      subordinates: [{...}, {...}, {...}] (Array of IDs, Update when a subordinate is edited/deleted)
     }
   },
   errors: ['...', '...', ...] (Array of Errors. Updated anytime)
